@@ -1,0 +1,17 @@
+{
+  "name": "dramanalytics",
+  "version": "1.0.0",
+  "description": "Scotch Whisky Flavor Explorer - Interactive Data Analysis Dashboard",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["whisky", "data-visualization", "dashboard", "scotch"],
+  "author": "Karol Głębocki",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
